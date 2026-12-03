@@ -36,18 +36,34 @@ void collect_triples() {
     (void)total;
 }
 
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
+void midpoint_value() {
+    int a = 14, b = 30;
+    int mid = (a + b) / 2;
+    (void)mid;
+}
+
 extern "C" int silver_cove();
-extern "C" void misty_meadow();
-extern "C" void subtle_ripple();
-extern "C" void sable_marble();
+extern "C" void silver_thorn();
+extern "C" void serene_maple();
+extern "C" void eager_fjord();
+extern "C" void gentle_ember();
 
 int main() {
     sum_pair();
     count_vowels();
     center_digit();
     collect_triples();
-    misty_meadow();
-    subtle_ripple();
-    sable_marble();
+    shift_left();
+    midpoint_value();
+    silver_thorn();
+    serene_maple();
+    eager_fjord();
+    gentle_ember();
     return silver_cove();
 }
